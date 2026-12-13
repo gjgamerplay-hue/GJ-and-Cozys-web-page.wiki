@@ -1,0 +1,1 @@
+hello this is one of the owners of the website, COZY, today I will tell you how we made it. first my friend asked me could you make code for a website i said yes and that is how it was made
